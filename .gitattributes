@@ -1,0 +1,22 @@
+* text=auto eol=lf
+
+*.blade.php diff=html
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+
+/.github export-ignore
+/.editorconfig export-ignore
+/.env.example export-ignore
+/.env.production.example export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.npmrc export-ignore
+/tests export-ignore
+/tests/** export-ignore
+/phpunit.xml export-ignore
+/PLESK_DEPLOYMENT.md export-ignore
+/README.md export-ignore
+CHANGELOG.md export-ignore
+.styleci.yml export-ignore

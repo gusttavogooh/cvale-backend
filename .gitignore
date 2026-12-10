@@ -1,0 +1,86 @@
+# Secrets and machine-specific environments
+/.env
+/.env.*
+!/.env.example
+!/.env.production.example
+/auth.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependencies and local runtimes
+/node_modules/
+/vendor/
+/.venv-geospatial/
+__pycache__/
+*.py[cod]
+
+# Tests, test-only configuration and generated reports
+/tests/
+/phpunit.xml
+/coverage/
+/.nyc_output/
+/playwright-report/
+/test-results/
+**/tests/
+**/__tests__/
+**/e2e/
+*.test.*
+*.spec.*
+jest.config.*
+vitest.config.*
+playwright.config.*
+cypress.config.*
+
+# Runtime data, generated assets and caches
+*.log
+/.phpunit.cache/
+/.phpunit.result.cache
+/.php-cs-fixer.cache
+/.pint.cache
+/coverage/
+/docs/
+/public/build/
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail/
+
+# Local databases, dumps and backups
+/backups/
+/database/backups/
+/database/*.sqlite
+/database/*.sqlite-*
+/*.sql
+/*.sql.gz
+/cvale-backend*.zip
+/cvale-backend*.tar.gz
+
+# Local AI, editor and IDE tooling
+/.claude/
+/.codex/
+/.cursor/
+/.idea/
+/.mcp.json
+/.nova/
+/.vscode/
+/.zed/
+/AGENTS.md
+/CLAUDE.md
+/boost.json
+/.phpactor.json
+/_ide_helper.php
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Legacy local development files
+Homestead.json
+Homestead.yaml
+README.md
+.env.example
+.env.production.example
+PLESK_DEPLOYMENT.md

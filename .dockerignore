@@ -1,0 +1,5 @@
+*
+!requirements-geospatial.txt
+!docker
+!docker/local
+!docker/local/**
